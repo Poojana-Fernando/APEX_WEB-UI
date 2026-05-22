@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --apex-black: #090909;
+  --apex-dark: #0f0f0f;
+  --apex-cyan: #00d4ff;
+  --apex-orange: #ff4b00;
+  --apex-white: #ffffff;
+  --apex-muted: #a0a0a0;
+  --apex-card: #141414;
+  --apex-border: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--apex-black);
+  color: var(--apex-white);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+  letter-spacing: 0.04em;
+}
+
+::selection {
+  background: var(--apex-cyan);
+  color: var(--apex-black);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--apex-cyan) #111111;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--apex-cyan);
+  border-radius: 9999px;
+}
+
+.section-title {
+  @apply mb-4 text-4xl font-normal uppercase tracking-[0.12em] md:text-5xl;
+}
+
+.section-subtitle {
+  @apply text-sm uppercase tracking-[0.24em] text-[var(--apex-cyan)];
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-7xl px-6 py-20 md:px-10 md:py-24;
+}
